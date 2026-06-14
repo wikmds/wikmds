@@ -1,35 +1,8 @@
-<div align="center">
+[README (1).md](https://github.com/user-attachments/files/28930307/README.1.md)
+### wikmds
 
-```
-██████╗ ████████╗ ██████╗ ██╗  ██╗███╗  ██╗███╗  ██╗██╗
-██╔══██╗╚══██╔══╝██╔═══██╗╚██╗██╔╝████╗ ██║████╗ ██║██║
-██║  ██║   ██║   ██║   ██║ ╚███╔╝ ██╔██╗██║██╔██╗██║██║
-██║  ██║   ██║   ██║▄▄ ██║ ██╔██╗ ██║╚████║██║╚████║██║
-██████╔╝   ██║   ╚██████╔╝██╔╝╚██╗██║ ╚███║██║ ╚███║███████╗
-╚═════╝    ╚═╝    ╚══▀▀═╝ ╚═╝  ╚═╝╚═╝  ╚══╝╚═╝  ╚══╝╚══════╝
-```
-
-*building things. breaking things. figuring out which is which.*
-
-</div>
+python · kotlin · figuring things out
 
 ---
 
-```python
-me = {
-    "alias"   : "dtqxnnl",
-    "stack"   : ["Python", "Kotlin"],
-    "state"   : "compiling...",
-    "mood"    : lambda: "↯" * (hour % 3 + 1),
-}
-```
-
----
-
-<div align="center">
-
-**`[  wik  ]`** · **`[  trpp  ]`** · **`[  Ari55  ]`** · **`[  kotlin6  ]`**
-
-↓ *repos below, explore at your own risk* ↓
-
-</div>
+[wik](https://github.com/wikmds/wik) &nbsp;·&nbsp; [trpp](https://github.com/wikmds/trpp_w) &nbsp;·&nbsp; [Ari55](https://github.com/wikmds/Ari55) &nbsp;·&nbsp; [kotlin6](https://github.com/wikmds/kotlin6)
